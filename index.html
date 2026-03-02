@@ -1,0 +1,31 @@
+<!-- In this workshop, I am using iframe element to display a video -->
+ <!DOCTYPE html>
+ <html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Display videos in an iframe</title>
+    </head>
+    <body>
+        <h1>iframe Video Display</h1>
+        <iframe 
+        src="https://www.youtube.com/embed/I0_951_MPE0" 
+        frameborder="0"
+        width="560"
+        height="315"
+        allow="accelerometer autoplay clipboard-write encrypted-media gyroscope Web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        ></iframe>
+        <!-- iframe element is a replaced element just like img. This means it can also take the width and height properties to determine how tall and wide it should be.
+         allow attribute is like a permission list that tells the browser what features the iframe is allowed to use.
+         accelerometer lets the iframe use motion sensors so it can detect things like device tilting and rotation.
+         autoplay lets the video start playing automatically
+         clipboard-write lets the iframe write data to the user's clipboard.
+         encrypted-media attribute allows the use of encrypted media extensions to protect the video.
+         gyroscope attribute grants access to the device's motion and orientation sensors.
+         Web-share allow sharing the iframe content through the device's native share dialogs. 
+         referrerpolicy attribute sets the rule that determines how much details you share when your page connects to another page to strict-origin-when-cross-origin. This shares the full address on the same site, only the sites name on other sites, and nothing on insecure sites. 
+         allowfullscreen attribute implies, it allows the video to be viewed in full screen mode. -->
+    </body>
+ </html>
